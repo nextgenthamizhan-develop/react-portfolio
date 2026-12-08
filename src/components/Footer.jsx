@@ -5,9 +5,14 @@ export default function Footer() {
     <footer>
       <div className="wrap foot">
         <span>{profile.footerText}</span>
-        <a href={profile.linkedInUrl} target="_blank" rel="noopener">
-          LinkedIn
-        </a>
+        <span style={{ display: 'flex', gap: '22px' }}>
+          <a href={profile.linkedInUrl} target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+          <a href={profile.githubUrl} target="_blank" rel="noopener">
+            GitHub
+          </a>
+        </span>
       </div>
     </footer>
   )

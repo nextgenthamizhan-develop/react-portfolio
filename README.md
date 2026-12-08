@@ -1,9 +1,9 @@
-<<<<<<< HEAD
-# react-portfolio
-=======
 # Thanujan — Personal Portfolio (React)
 
 Vite + React version of Sooriyapalan Thanujan's personal portfolio.
+
+Live site: https://nextgenthamizhan-develop.github.io/react-portfolio/
+
 Same design, sections and real details as the standalone HTML page —
 no link to the old portfolio site anywhere.
 
@@ -13,27 +13,35 @@ Navigation → Hero → About → Skills → Projects → Work Experience (+ Edu
 
 ## Run it
 
-```bash
+```
 npm install
 npm run dev
 ```
 
 Then open the local URL Vite prints (usually http://localhost:5173).
 
-## Build for hosting
+## Build and deploy
 
-```bash
+```
 npm run build
-npm run preview   # optional: preview the production build
+npx gh-pages -d dist
 ```
 
-Upload the `dist/` folder to Netlify, Vercel or GitHub Pages.
+The live site serves from the `gh-pages` branch, so `npm run build` +
+`npx gh-pages -d dist` is what updates the live page. Push source changes
+to `main` as well:
+
+```
+git add .
+git commit -m "Describe the change"
+git push
+```
 
 ## Project structure
 
 ```
 index.html                  Page shell, title, Google Fonts
-public/assets/              Photos (profile, about, 6 project images)
+public/assets/              Photos (profile, 6 project images)
 src/
   main.jsx                  React entry point
   App.jsx                   Page assembly
@@ -41,8 +49,8 @@ src/
   data/portfolio.js         ALL text content — edit this one file to change wording
   components/
     Navbar.jsx              Sticky nav, active-link highlight, mobile menu
-    Hero.jsx                Name, role, stats, portrait in purple blob
-    About.jsx               Photo, bio, highlights list
+    Hero.jsx                Name, role, stats, portrait
+    About.jsx               Bio + highlights (text only, no photo)
     Skills.jsx              Tech tiles (HTML5…Git) + 6 expertise cards
     Projects.jsx            6 project cards with real photos (incl. Trending Dart)
     Experience.jsx          Work timeline + education cards
@@ -59,4 +67,3 @@ src/
   buttons, so the message is never silently lost.
 - Project cards have no Live Demo / Source Code links because no real
   URLs exist for these projects — none were invented.
->>>>>>> 2591b1e (My portfolio React app)

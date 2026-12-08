@@ -1,8 +1,6 @@
 // All content copied exactly from Thanujan's existing portfolio page.
 // Edit this one file to change text across the whole site.
 
-const base = import.meta.env.BASE_URL;
-
 export const profile = {
   name: 'Sooriyapalan Thanujan',
   brandName: 'Thanujan',
@@ -16,8 +14,10 @@ export const profile = {
   whatsappNumber: '94762695281',
   location: 'Kilinochchi, Sri Lanka',
   locationUrl: 'https://www.google.com/maps/search/?api=1&query=Kilinochchi,+Sri+Lanka',
-  linkedInUrl: 'https://www.linkedin.com/in/thanujan-sooriyapalan-64b9253b6',
-  linkedInLabel: 'thanujan-sooriyapalan',
+  linkedInUrl: 'https://www.linkedin.com/in/sooriyapalan-thanujan/',
+  linkedInLabel: 'sooriyapalan-thanujan',
+  githubUrl: 'https://github.com/nextgenthamizhan-develop',
+  githubLabel: 'nextgenthamizhan-develop',
   footerText: '© 2026 Thanujan-NextgenLab. All rights reserved.',
 }
 
@@ -32,8 +32,8 @@ export const navLinks = [
 
 export const stats = [
   { value: '5+', label: 'Years of Experience' },
-  { value: '10+', label: 'Projects Completed' },
-  { value: '10+', label: 'Happy Clients' },
+  { value: '6', label: 'Featured Projects' },
+  { value: '2', label: 'Fields — Software + Mechatronics' },
 ]
 
 export const aboutParagraphs = [
@@ -121,7 +121,7 @@ export const projectsIntro = 'My latest work — automation and IoT builds, plus
 
 export const projects = [
   {
-    image: `${base}assets/project-face-mask.png`,
+    image: `${import.meta.env.BASE_URL}assets/project-face-mask.png`,
     alt: 'Face mask detection and automatic gate control prototype with Arduino, camera and LCD display',
     category: 'Automation Project',
     title: 'Face Mask Detection & Automatic Gate Control',
@@ -129,7 +129,7 @@ export const projects = [
     tags: ['Embedded Systems', 'Automation', 'IoT'],
   },
   {
-    image: `${base}assets/project-auto-parking.png`,
+    image: `${import.meta.env.BASE_URL}assets/project-auto-parking.png`,
     alt: 'Auto car parking dashboard showing live parking slots, sensors and servo gate automation',
     category: 'IoT · Embedded · Automation',
     title: 'Auto Car Parking',
@@ -137,7 +137,7 @@ export const projects = [
     tags: ['Arduino', 'C/C++', 'IoT'],
   },
   {
-    image: `${base}assets/project-smart-irrigation.png`,
+    image: `${import.meta.env.BASE_URL}assets/project-smart-irrigation.png`,
     alt: 'Smart irrigation system built with Arduino Uno, soil moisture sensor, temperature sensor and water pump',
     category: 'IoT System Development',
     title: 'Smart Irrigation System',
@@ -145,7 +145,7 @@ export const projects = [
     tags: ['Arduino Uno', 'Sensors', 'Agri-Tech'],
   },
   {
-    image: `${base}assets/project-cloud-budget.png`,
+    image: `${import.meta.env.BASE_URL}assets/project-cloud-budget.png`,
     alt: 'Cloud Budget web app sign-in screen for personal finance and loans',
     category: 'Web Design',
     title: 'Cloud Budget — Personal Finance & Loans',
@@ -153,7 +153,7 @@ export const projects = [
     tags: ['Web App', 'Finance'],
   },
   {
-    image: `${base}assets/project-farm-ledger.png`,
+    image: `${import.meta.env.BASE_URL}assets/project-farm-ledger.png`,
     alt: 'Farm Ledger web app sign-in screen for mushroom farm daily accounts',
     category: 'Web Design',
     title: 'Farm Ledger — Mushroom Farm Ledger',
@@ -161,7 +161,7 @@ export const projects = [
     tags: ['Web App', 'Agri-Tech'],
   },
   {
-    image: `${base}assets/project-ecommerce.png`,
+    image: `${import.meta.env.BASE_URL}assets/project-ecommerce.png`,
     alt: 'Trending Dart e-commerce website homepage with search bar, product categories and a wall-mounted double soap holder feature banner',
     category: 'E-Commerce · Web Design',
     title: 'Trending Dart — E-Commerce Website',
@@ -170,9 +170,18 @@ export const projects = [
   },
 ]
 
-export const experienceIntro = 'Industry experience across manufacturing, automation and ports — from my CV.'
+export const experienceIntro = 'Industry experience across web development, manufacturing, automation and ports — from my CV.'
 
+// Roles and date ranges taken from Thanujan's CV (S.Thanujan_Software.pdf).
 export const experience = [
+  {
+    company: 'Web.development (Digital World)',
+    role: 'Web Development Intern',
+    period: 'OCT 2026 – DEC 2026',
+    duration: '3 months',
+    sector: 'WEB DEVELOPMENT',
+    text: 'Built an e-commerce website during a web development internship — responsive pages, product sections and user-friendly layouts with HTML, CSS and JavaScript, following a real project workflow of building, testing and refining web pages.',
+  },
   {
     company: 'Omega Line Pvt. Ltd.',
     role: 'Engineer Assistant',
